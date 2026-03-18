@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <classpath>
 	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+<<<<<<< HEAD
 	<classpathentry kind="src" path="skill8-main-main/skill8-main/src/main/java"/>
 	<classpathentry kind="src" path="skill8-main-main/skill8-main/src/test/java"/>
+=======
+	<classpathentry kind="src" path="Harshithaa06-Skill12-FSAD-b073251/backend/src/main/java"/>
+	<classpathentry kind="src" path="Harshithaa06-Skill12-FSAD-b073251/backend/src/test/java"/>
+>>>>>>> 4433be0816c05d2ed67f5e76eb730b45872137cb
 	<classpathentry kind="output" path="bin"/>
 </classpath>
